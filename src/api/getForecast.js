@@ -6,9 +6,7 @@ async function getForecasts(lat, lon) {
             params: {
                 latitude: lat,
                 longitude: lon,
-                current: "temperature_2m,weather_code",
-                hourly: "temperature_2m",
-                daily: "temperature_2m_max,temperature_2m_min,precipitation_probability_max,relative_humidity_2m_max,wind_speed_10m_max,uv_index_max",
+                daily: "weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,relative_humidity_2m_max,wind_speed_10m_max,uv_index_max",
                 timezone: "auto",
             }
         })
